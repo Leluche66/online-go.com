@@ -1291,10 +1291,7 @@ export class GobanController extends EventEmitter<GobanControllerEvents> {
         } else {
             void alert
                 .fire({
-                    text: pgettext(
-                        "Confirmation before deleting a move branch",
-                        "This will remove the current move and every move that follows it, including any variations. Other branches will not be affected.",
-                    ),
+                    text: _("Are you sure you wish to remove this move branch?"),
                     showCancelButton: true,
                 })
                 .then(({ value: accept }) => {
